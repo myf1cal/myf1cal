@@ -22,7 +22,7 @@
 
 ---
 
-### ⚡ Featured Project
+### Featured Project
 
 <div align="center">
   <a href="https://github.com/myf1cal/Aether">
