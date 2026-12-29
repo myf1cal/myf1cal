@@ -1,4 +1,3 @@
-
 <div align="center">
   
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A8B1FF&center=true&vCenter=true&width=435&lines=hi%2C+i'm+myf1cal;" alt="Typing SVG" />
@@ -26,7 +25,7 @@
 
 <div align="center">
   <a href="https://github.com/myf1cal/Aether">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=myf1cal&repo=Aether&theme=transparent&hide_border=true&title_color=A8B1FF&icon_color=A8B1FF&text_color=C9D1D9" alt="Aether Repo" />
+    <img src="https://wow-neon-nu.vercel.app/api/pin/?username=myf1cal&repo=Aether&theme=transparent&hide_border=true&title_color=A8B1FF&icon_color=A8B1FF&text_color=C9D1D9" alt="Aether Repo" />
   </a>
 </div>
 
@@ -37,8 +36,8 @@
 
   <br/><br/>
 
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=myf1cal&show_icons=true&theme=transparent&hide_border=true&title_color=A8B1FF&icon_color=A8B1FF&text_color=C9D1D9" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myf1cal&layout=compact&theme=transparent&hide_border=true&title_color=A8B1FF&text_color=C9D1D9" />
+  <img height="150em" src="https://wow-neon-nu.vercel.app/api?username=myf1cal&show_icons=true&theme=transparent&hide_border=true&title_color=A8B1FF&icon_color=A8B1FF&text_color=C9D1D9" alt="GitHub Stats" />
+  <img height="150em" src="https://wow-neon-nu.vercel.app/api/top-langs/?username=myf1cal&layout=compact&theme=transparent&hide_border=true&title_color=A8B1FF&text_color=C9D1D9" alt="Most Used Languages" />
 
   <br/><br/>
 
