@@ -7,7 +7,7 @@
   <p>Creating nothing.</p>
 
   <p>
-    <img src="https://skillicons.dev/icons?i=python,git,github,mysql,discord,vscode,windows&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=python,github,discord,vscode&theme=dark" alt="Tech Stack" />
   </p>
 
   <details>
