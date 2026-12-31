@@ -14,7 +14,7 @@
 <summary><b>socials & setup</b></summary>
 <br/>
 <p>
-<a href="https://myf1cal.github.io"><img src="https://img.shields.io/badge/Website-myf1cal.github.io-A8B1FF?style=flat-square&logo=googlechrome&logoColor=A8B1FF&labelColor=161820" alt="Website: myf1cal.github.io" /></a>
+<a href="https://myf1cal.pages.dev"><img src="https://img.shields.io/badge/Website-myf1cal.pages.dev-A8B1FF?style=flat-square&logo=googlechrome&logoColor=A8B1FF&labelColor=161820" alt="Website: myf1cal.pages.dev" /></a>
 <img src="https://img.shields.io/badge/Discord-myf1cal-A8B1FF?style=flat-square&logo=discord&logoColor=A8B1FF&labelColor=161820" alt="Discord: myf1cal" />
 </p>
 <table>
