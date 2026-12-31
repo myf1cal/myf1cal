@@ -10,45 +10,44 @@
     <img src="https://skillicons.dev/icons?i=python,github,discord,vscode&theme=dark" alt="Tech Stack" />
   </p>
 
-  <details>
-    <summary><b>socials & setup</b></summary>
-    <br/>
-
-    <p>
-      <img src="https://img.shields.io/badge/Discord-myf1cal-A8B1FF?style=flat-square&logo=discord&logoColor=A8B1FF&labelColor=161820" alt="Discord: myf1cal" />
-    </p>
-
-    <table>
-      <tr>
-        <th align="left">Component</th>
-        <th align="left">Spec</th>
-      </tr>
-      <tr>
-        <td><b>CPU</b></td>
-        <td>AMD Ryzen 7 5800X (8C / 16T)</td>
-      </tr>
-      <tr>
-        <td><b>GPU</b></td>
-        <td>NVIDIA GeForce RTX 5060 Ti 16 GB</td>
-      </tr>
-      <tr>
-        <td><b>Board</b></td>
-        <td>MSI B450-A PRO MAX</td>
-      </tr>
-      <tr>
-        <td><b>Memory</b></td>
-        <td>16 GB DDR4</td>
-      </tr>
-      <tr>
-        <td><b>Storage</b></td>
-        <td>1 TB NVMe SSD</td>
-      </tr>
-      <tr>
-        <td><b>OS</b></td>
-        <td>Windows 11</td>
-      </tr>
-    </table>
-  </details>
+<details>
+<summary><b>socials & setup</b></summary>
+<br/>
+<p>
+<a href="https://myf1cal.github.io"><img src="https://img.shields.io/badge/Website-myf1cal.github.io-A8B1FF?style=flat-square&logo=googlechrome&logoColor=A8B1FF&labelColor=161820" alt="Website: myf1cal.github.io" /></a>
+<img src="https://img.shields.io/badge/Discord-myf1cal-A8B1FF?style=flat-square&logo=discord&logoColor=A8B1FF&labelColor=161820" alt="Discord: myf1cal" />
+</p>
+<table>
+<tr>
+<th align="left">Component</th>
+<th align="left">Spec</th>
+</tr>
+<tr>
+<td><b>CPU</b></td>
+<td>AMD Ryzen 7 5800X (8C / 16T)</td>
+</tr>
+<tr>
+<td><b>GPU</b></td>
+<td>NVIDIA GeForce RTX 5060 Ti 16 GB</td>
+</tr>
+<tr>
+<td><b>Board</b></td>
+<td>MSI B450-A PRO MAX</td>
+</tr>
+<tr>
+<td><b>Memory</b></td>
+<td>16 GB DDR4</td>
+</tr>
+<tr>
+<td><b>Storage</b></td>
+<td>1 TB NVMe SSD</td>
+</tr>
+<tr>
+<td><b>OS</b></td>
+<td>Windows 11</td>
+</tr>
+</table>
+</details>
 
   <br/>
   <img src="assets/divider.svg" width="85%" alt="" />
